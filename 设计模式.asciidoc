@@ -1,1 +1,1 @@
-Welcome to the java-learning wiki!
+主要是是对各个设计模式的code以及理解
